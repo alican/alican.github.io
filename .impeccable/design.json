@@ -1,0 +1,987 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T20:06:51+00:00",
+  "title": "Design System: ALICAN.DE Teletext",
+  "extensions": {
+    "colorMeta": {
+      "tt-black": {
+        "role": "neutral",
+        "displayName": "Teletext Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#242424",
+          "#404040",
+          "#5D5D5D",
+          "#808080",
+          "#A4A4A4",
+          "#CACACA",
+          "#EEEEEE"
+        ]
+      },
+      "tt-red": {
+        "role": "secondary",
+        "displayName": "Teletext Red",
+        "canonical": "#FF0000",
+        "tonalRamp": [
+          "#1E0000",
+          "#4B0201",
+          "#7C0503",
+          "#B00B06",
+          "#CE5244",
+          "#E2897B",
+          "#F2BCB3",
+          "#FFE8E3"
+        ]
+      },
+      "tt-green": {
+        "role": "secondary",
+        "displayName": "Teletext Green",
+        "canonical": "#00FF00",
+        "tonalRamp": [
+          "#001100",
+          "#002F00",
+          "#005100",
+          "#007500",
+          "#3B9736",
+          "#7AB775",
+          "#B3D6B0",
+          "#E3F4E2"
+        ]
+      },
+      "tt-yellow": {
+        "role": "primary",
+        "displayName": "Teletext Yellow",
+        "canonical": "#FFFF00",
+        "tonalRamp": [
+          "#0D0C00",
+          "#292600",
+          "#474300",
+          "#686200",
+          "#888600",
+          "#A9AB52",
+          "#CDCF9F",
+          "#EFF1DA"
+        ]
+      },
+      "tt-blue": {
+        "role": "secondary",
+        "displayName": "Teletext Blue",
+        "canonical": "#0000FF",
+        "tonalRamp": [
+          "#020824",
+          "#081E55",
+          "#15368C",
+          "#2251C8",
+          "#4E7BDF",
+          "#81A3EB",
+          "#B6CBF5",
+          "#E4EFFF"
+        ]
+      },
+      "tt-magenta": {
+        "role": "secondary",
+        "displayName": "Teletext Magenta",
+        "canonical": "#FF00FF",
+        "tonalRamp": [
+          "#180217",
+          "#3D083C",
+          "#661566",
+          "#932292",
+          "#B258AF",
+          "#CB8BC8",
+          "#E2BCE0",
+          "#FAE8F9"
+        ]
+      },
+      "tt-cyan": {
+        "role": "primary",
+        "displayName": "Teletext Cyan",
+        "canonical": "#00FFFF",
+        "tonalRamp": [
+          "#001011",
+          "#002F30",
+          "#005052",
+          "#007577",
+          "#009697",
+          "#5BB6B5",
+          "#A6D5D4",
+          "#DEF4F3"
+        ]
+      },
+      "tt-white": {
+        "role": "primary",
+        "displayName": "Teletext White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#242424",
+          "#404040",
+          "#5D5D5D",
+          "#808080",
+          "#A4A4A4",
+          "#CACACA",
+          "#EEEEEE"
+        ]
+      },
+      "room": {
+        "role": "neutral",
+        "displayName": "Room",
+        "canonical": "#0B0B0D",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242425",
+          "#3F3F41",
+          "#5D5D60",
+          "#808082",
+          "#A4A4A6",
+          "#CACACB",
+          "#EEEEEF"
+        ]
+      },
+      "room-lift": {
+        "role": "neutral",
+        "displayName": "Room Lift",
+        "canonical": "#16171B",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#232426",
+          "#3F3F43",
+          "#5C5D62",
+          "#7F8084",
+          "#A4A4A7",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "tube-off": {
+        "role": "neutral",
+        "displayName": "Tube Off",
+        "canonical": "#191C1B",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#232424",
+          "#3E403F",
+          "#5B5E5D",
+          "#7E8180",
+          "#A3A5A4",
+          "#C9CBCA",
+          "#EEEEEE"
+        ]
+      },
+      "body-edge": {
+        "role": "neutral",
+        "displayName": "Body Edge",
+        "canonical": "#0B0B0C",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#242424",
+          "#404040",
+          "#5D5D5F",
+          "#808081",
+          "#A4A4A5",
+          "#CACACB",
+          "#EEEEEF"
+        ]
+      },
+      "body-shoulder": {
+        "role": "neutral",
+        "displayName": "Body Shoulder",
+        "canonical": "#1A1A1D",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242425",
+          "#3F3F42",
+          "#5D5D61",
+          "#808083",
+          "#A4A4A6",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "body-face": {
+        "role": "neutral",
+        "displayName": "Body Face",
+        "canonical": "#232326",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242425",
+          "#3F3F42",
+          "#5D5D61",
+          "#808083",
+          "#A4A4A6",
+          "#CACACB",
+          "#EEEEEF"
+        ]
+      },
+      "key-rubber": {
+        "role": "neutral",
+        "displayName": "Key Rubber",
+        "canonical": "#3B3C40",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#232426",
+          "#3F4043",
+          "#5C5D61",
+          "#7F8084",
+          "#A4A4A7",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "key-rubber-hi": {
+        "role": "neutral",
+        "displayName": "Key Rubber Hi",
+        "canonical": "#4B4C51",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#232426",
+          "#3F3F43",
+          "#5C5D62",
+          "#7F8084",
+          "#A4A4A7",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "key-rubber-lo": {
+        "role": "neutral",
+        "displayName": "Key Rubber Lo",
+        "canonical": "#303135",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#232426",
+          "#3F4043",
+          "#5C5D62",
+          "#7F8084",
+          "#A4A4A7",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "digit-rubber": {
+        "role": "neutral",
+        "displayName": "Digit Rubber",
+        "canonical": "#56575C",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#232426",
+          "#3F3F43",
+          "#5C5D62",
+          "#7F8084",
+          "#A4A4A7",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "digit-rubber-hi": {
+        "role": "neutral",
+        "displayName": "Digit Rubber Hi",
+        "canonical": "#67686D",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#232426",
+          "#3F3F43",
+          "#5C5D62",
+          "#7F8084",
+          "#A4A4A7",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "digit-rubber-lo": {
+        "role": "neutral",
+        "displayName": "Digit Rubber Lo",
+        "canonical": "#4A4B50",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#232426",
+          "#3F3F43",
+          "#5C5D62",
+          "#7F8084",
+          "#A4A4A7",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "key-well": {
+        "role": "neutral",
+        "displayName": "Key Well",
+        "canonical": "#09090A",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#242424",
+          "#404040",
+          "#5D5D5F",
+          "#808081",
+          "#A4A4A5",
+          "#CACACB",
+          "#EEEEEF"
+        ]
+      },
+      "legend": {
+        "role": "neutral",
+        "displayName": "Legend",
+        "canonical": "#F2F2F3",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#242424",
+          "#404040",
+          "#5D5D5E",
+          "#808081",
+          "#A4A4A5",
+          "#CACACB",
+          "#EEEEEE"
+        ]
+      },
+      "print": {
+        "role": "neutral",
+        "displayName": "Print",
+        "canonical": "#C9CACD",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242425",
+          "#3F4041",
+          "#5D5D60",
+          "#7F8082",
+          "#A4A4A6",
+          "#CACACB",
+          "#EEEEEF"
+        ]
+      },
+      "print-silver": {
+        "role": "neutral",
+        "displayName": "Print Silver",
+        "canonical": "#C8C8CC",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242425",
+          "#3F3F42",
+          "#5D5D60",
+          "#808083",
+          "#A4A4A6",
+          "#CACACB",
+          "#EEEEEF"
+        ]
+      },
+      "print-model": {
+        "role": "neutral",
+        "displayName": "Print Model",
+        "canonical": "#8F9095",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#232426",
+          "#3F3F43",
+          "#5C5D62",
+          "#7F8084",
+          "#A4A4A7",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "ir-window": {
+        "role": "neutral",
+        "displayName": "Ir Window",
+        "canonical": "#3D0A0F",
+        "tonalRamp": [
+          "#140707",
+          "#351C1C",
+          "#5B3333",
+          "#834C4C",
+          "#A37171",
+          "#BF9A99",
+          "#DBC4C4",
+          "#F6ECEB"
+        ]
+      },
+      "ir-window-deep": {
+        "role": "neutral",
+        "displayName": "Ir Window Deep",
+        "canonical": "#190406",
+        "tonalRamp": [
+          "#100909",
+          "#2D2021",
+          "#4E393A",
+          "#725556",
+          "#93797A",
+          "#B29FA0",
+          "#D3C7C8",
+          "#F2EDED"
+        ]
+      },
+      "led-off": {
+        "role": "neutral",
+        "displayName": "Led Off",
+        "canonical": "#4A1015",
+        "tonalRamp": [
+          "#150707",
+          "#371B1B",
+          "#5D3131",
+          "#86494A",
+          "#A6706F",
+          "#C29998",
+          "#DCC4C3",
+          "#F7EBEB"
+        ]
+      },
+      "led-on": {
+        "role": "neutral",
+        "displayName": "Led On",
+        "canonical": "#FF2B20",
+        "tonalRamp": [
+          "#1E0000",
+          "#4B0201",
+          "#7C0503",
+          "#B00B07",
+          "#CE5244",
+          "#E2897B",
+          "#F2BCB3",
+          "#FFE8E3"
+        ]
+      },
+      "power-red": {
+        "role": "secondary",
+        "displayName": "Power Red",
+        "canonical": "#AD161D",
+        "tonalRamp": [
+          "#1D0102",
+          "#480708",
+          "#771214",
+          "#AB1E21",
+          "#C95750",
+          "#DE8B83",
+          "#EFBDB7",
+          "#FFE8E5"
+        ]
+      },
+      "power-red-hi": {
+        "role": "secondary",
+        "displayName": "Power Red Hi",
+        "canonical": "#D8333A",
+        "tonalRamp": [
+          "#1F0001",
+          "#4B0107",
+          "#7C0213",
+          "#B1051F",
+          "#CE514F",
+          "#E28882",
+          "#F2BBB6",
+          "#FFE7E5"
+        ]
+      },
+      "power-red-lo": {
+        "role": "secondary",
+        "displayName": "Power Red Lo",
+        "canonical": "#7E0C12",
+        "tonalRamp": [
+          "#1A0403",
+          "#42110F",
+          "#6E221F",
+          "#9D3531",
+          "#BC625B",
+          "#D3918A",
+          "#E8C0BB",
+          "#FDE9E7"
+        ]
+      },
+      "fastext-red": {
+        "role": "secondary",
+        "displayName": "Fastext Red",
+        "canonical": "#A2242A",
+        "tonalRamp": [
+          "#1B0303",
+          "#440D0E",
+          "#721C1E",
+          "#A32C2F",
+          "#C15D5A",
+          "#D88E89",
+          "#EBBEBA",
+          "#FFE9E7"
+        ]
+      },
+      "fastext-green": {
+        "role": "secondary",
+        "displayName": "Fastext Green",
+        "canonical": "#267A3F",
+        "tonalRamp": [
+          "#010F04",
+          "#072C12",
+          "#124C24",
+          "#1E6F37",
+          "#539060",
+          "#87B18E",
+          "#BAD2BD",
+          "#E6F2E8"
+        ]
+      },
+      "fastext-yellow": {
+        "role": "secondary",
+        "displayName": "Fastext Yellow",
+        "canonical": "#B5962B",
+        "tonalRamp": [
+          "#110A00",
+          "#2F2200",
+          "#513D00",
+          "#765A00",
+          "#967E30",
+          "#B4A471",
+          "#D4CAAE",
+          "#F3EEE1"
+        ]
+      },
+      "fastext-blue": {
+        "role": "secondary",
+        "displayName": "Fastext Blue",
+        "canonical": "#2B4B9D",
+        "tonalRamp": [
+          "#040A1D",
+          "#122247",
+          "#243C75",
+          "#3858A8",
+          "#5F7EC3",
+          "#8DA4D6",
+          "#BCCBE8",
+          "#E8EFFD"
+        ]
+      },
+      "fastext-red-hi": {
+        "role": "secondary",
+        "displayName": "Fastext Red Hi",
+        "canonical": "#CF4A50",
+        "tonalRamp": [
+          "#1C0203",
+          "#450B10",
+          "#731921",
+          "#A52733",
+          "#C45B5C",
+          "#D98D8B",
+          "#ECBDBB",
+          "#FFE8E7"
+        ]
+      },
+      "fastext-green-hi": {
+        "role": "secondary",
+        "displayName": "Fastext Green Hi",
+        "canonical": "#4DA667",
+        "tonalRamp": [
+          "#010F04",
+          "#032D12",
+          "#094D24",
+          "#117037",
+          "#4E9160",
+          "#84B28E",
+          "#B8D3BD",
+          "#E6F2E8"
+        ]
+      },
+      "fastext-yellow-hi": {
+        "role": "secondary",
+        "displayName": "Fastext Yellow Hi",
+        "canonical": "#E2C85B",
+        "tonalRamp": [
+          "#100B00",
+          "#2E2300",
+          "#4F3E00",
+          "#735B00",
+          "#93802B",
+          "#B2A56F",
+          "#D2CBAC",
+          "#F2EFE0"
+        ]
+      },
+      "fastext-blue-hi": {
+        "role": "secondary",
+        "displayName": "Fastext Blue Hi",
+        "canonical": "#5576C8",
+        "tonalRamp": [
+          "#040A1C",
+          "#142245",
+          "#273C73",
+          "#3B59A4",
+          "#627EBF",
+          "#8FA4D4",
+          "#BECBE7",
+          "#E8EFFC"
+        ]
+      },
+      "masking-paper": {
+        "role": "neutral",
+        "displayName": "Masking Paper",
+        "canonical": "#E2D1A1",
+        "tonalRamp": [
+          "#0E0B03",
+          "#2A2310",
+          "#493F20",
+          "#6B5C32",
+          "#8C7F5C",
+          "#ADA48B",
+          "#CFCABB",
+          "#F1EEE7"
+        ]
+      },
+      "marker-ink": {
+        "role": "neutral",
+        "displayName": "Marker Ink",
+        "canonical": "#17171A",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242425",
+          "#3F3F42",
+          "#5D5D61",
+          "#808083",
+          "#A4A4A6",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "tape-film": {
+        "role": "neutral",
+        "displayName": "Tape Film",
+        "canonical": "rgba(232, 208, 136, 0.2)"
+      },
+      "tape-gloss": {
+        "role": "neutral",
+        "displayName": "Tape Gloss",
+        "canonical": "rgba(255, 250, 230, 0.08)"
+      },
+      "tape-edge": {
+        "role": "neutral",
+        "displayName": "Tape Edge",
+        "canonical": "rgba(255, 247, 222, 0.5)"
+      },
+      "tape-crease": {
+        "role": "neutral",
+        "displayName": "Tape Crease",
+        "canonical": "rgba(255, 250, 235, 0.2)"
+      },
+      "tape-bubble": {
+        "role": "neutral",
+        "displayName": "Tape Bubble",
+        "canonical": "rgba(255, 250, 235, 0.35)"
+      },
+      "tape-dirt": {
+        "role": "neutral",
+        "displayName": "Tape Dirt",
+        "canonical": "rgba(30, 22, 10, 0.6)"
+      },
+      "ir-glint": {
+        "role": "neutral",
+        "displayName": "Ir Glint",
+        "canonical": "rgba(255, 140, 140, 0.16)"
+      },
+      "hint": {
+        "role": "neutral",
+        "displayName": "Hint",
+        "canonical": "#8B8E96",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232427",
+          "#3E4045",
+          "#5B5D65",
+          "#7E8086",
+          "#A3A4A9",
+          "#C9CACD",
+          "#EEEEF0"
+        ]
+      },
+      "kbd-face": {
+        "role": "neutral",
+        "displayName": "Kbd Face",
+        "canonical": "#1D1E22",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#232426",
+          "#3F4043",
+          "#5C5D62",
+          "#7F8084",
+          "#A4A4A7",
+          "#CACACC",
+          "#EEEEEF"
+        ]
+      },
+      "kbd-edge": {
+        "role": "neutral",
+        "displayName": "Kbd Edge",
+        "canonical": "#2E3035",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#232426",
+          "#3E4044",
+          "#5B5D63",
+          "#7E8085",
+          "#A3A4A8",
+          "#C9CACC",
+          "#EEEEEF"
+        ]
+      },
+      "legend-soft": {
+        "role": "neutral",
+        "displayName": "Legend Soft",
+        "canonical": "#D2D3D7"
+      }
+    },
+    "typographyMeta": {
+      "teletext": {
+        "displayName": "Teletext",
+        "purpose": "Every character on the screen; one size, 12x20 virtual cell."
+      },
+      "maker": {
+        "displayName": "Maker's mark",
+        "purpose": "ALICAN at the top of the remote."
+      },
+      "key": {
+        "displayName": "Key legend",
+        "purpose": "Legends on function keys."
+      },
+      "key-digit": {
+        "displayName": "Digit legend",
+        "purpose": "Number keys."
+      },
+      "key-prog": {
+        "displayName": "PROGR legend",
+        "purpose": "The - and + keys."
+      },
+      "key-phone": {
+        "displayName": "Key legend (phone)",
+        "purpose": "Function keys on phones."
+      },
+      "key-digit-phone": {
+        "displayName": "Digit legend (phone)",
+        "purpose": "Number keys on phones."
+      },
+      "print": {
+        "displayName": "Printed label",
+        "purpose": "PROGR, TELETEXT and the model number on the body."
+      },
+      "key-label": {
+        "displayName": "Key label",
+        "purpose": "INDEX, HOLD, REVEAL."
+      },
+      "key-label-phone": {
+        "displayName": "Key label (phone)",
+        "purpose": "INDEX, HOLD, REVEAL on phones."
+      },
+      "marker": {
+        "displayName": "Marker",
+        "purpose": "The handwritten masking-tape label only."
+      },
+      "hint": {
+        "displayName": "Hint",
+        "purpose": "Keyboard note under the remote on desktop."
+      }
+    },
+    "shadows": [
+      {
+        "name": "set",
+        "value": "0 0 0 1px #000, 0 0 0 9px #141518, 0 0 0 10px #232429, 0 50px 90px -30px rgba(0,0,0,0.9)",
+        "purpose": "Flat bezel rings and the set's deep shadow."
+      },
+      {
+        "name": "remote",
+        "value": "0 32px 54px -20px rgba(0,0,0,0.9), 0 8px 14px -6px rgba(0,0,0,0.7)",
+        "purpose": "The remote lying on the table."
+      },
+      {
+        "name": "key",
+        "value": "0 0 0 2px #09090A, 0 3px 4px 1px rgba(0,0,0,0.55)",
+        "purpose": "Rubber key in its well."
+      },
+      {
+        "name": "key-pressed",
+        "value": "0 0 0 2px #09090A, 0 1px 1px rgba(0,0,0,0.6)",
+        "purpose": "Key held down."
+      }
+    ],
+    "motion": [
+      {
+        "name": "power-on",
+        "value": "820ms cubic-bezier(0.2, 0.7, 0.1, 1)",
+        "purpose": "The tube opening from a line of light on first load."
+      },
+      {
+        "name": "page-search",
+        "value": "45ms per step",
+        "purpose": "The header page counter rolling while a page is found."
+      },
+      {
+        "name": "row-paint",
+        "value": "2 rows per animation frame",
+        "purpose": "Rows arriving top to bottom when a page lands."
+      },
+      {
+        "name": "flash",
+        "value": "1s step-end, foreground hidden from 75%",
+        "purpose": "The teletext flash attribute."
+      },
+      {
+        "name": "key-press",
+        "value": "60ms ease-out, translateY(1px)",
+        "purpose": "Remote key travel."
+      },
+      {
+        "name": "subpage-rotate",
+        "value": "16000ms (888: 2600ms)",
+        "purpose": "Automatic subpage carousel unless HOLD."
+      },
+      {
+        "name": "power-off",
+        "value": "460ms cubic-bezier(0.5, 0, 0.75, 0)",
+        "purpose": "The picture collapsing to a line and a dot when the power key is pressed."
+      },
+      {
+        "name": "flicker-tube",
+        "value": "0.16s steps(1), black overlay opacity 0.008 to 0.035",
+        "purpose": "CRT brightness jitter, kept under 4%."
+      },
+      {
+        "name": "snow",
+        "value": "0.48s steps(1), noise layer jumping between four offsets",
+        "purpose": "Faint signal snow over the tube."
+      },
+      {
+        "name": "hum-bar",
+        "value": "8s linear, translateY(560%)",
+        "purpose": "The mains hum bar rolling down the picture."
+      },
+      {
+        "name": "switch-on",
+        "value": "interference 1150ms, roll 700ms, test card 2100ms (power key: 450/350/900ms)",
+        "purpose": "The switch-on sequence before the first page."
+      },
+      {
+        "name": "game-frame",
+        "value": "logic at 120Hz steps, drawing at 30fps",
+        "purpose": "Game updates on the mosaic canvas."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "max-width: 820px, or aspect-ratio <= 1/1"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Remote key",
+      "kind": "button",
+      "refersTo": "remote-key",
+      "description": "Domed rubber keys in their wells: lighter number keys, darker function keys.",
+      "html": "<div style=\"display:flex;gap:14px;padding:12px;background:#232326\"><button class=\"ds-key digit\">5</button><button class=\"ds-key\">&minus;</button><button class=\"ds-key\">+</button></div>",
+      "css": ".ds-key { background: radial-gradient(130% 100% at 50% 16%, #4B4C51 0%, #3B3C40 58%, #303135 100%); color: #F2F2F3; font: 600 16px/1 'Archivo Narrow', 'Arial Narrow', sans-serif; height: 32px; min-width: 48px; border: 0; border-radius: 9px 9px 11px 11px; box-shadow: 0 0 0 2px #09090A, 0 3px 4px 1px rgba(0,0,0,0.55); cursor: pointer; transition: transform 60ms ease-out, box-shadow 60ms ease-out; } .ds-key.digit { background: radial-gradient(130% 100% at 50% 16%, #67686D 0%, #56575C 58%, #4A4B50 100%); font-size: 17px; } .ds-key:hover { filter: brightness(1.1); } .ds-key:active { transform: translateY(1px); box-shadow: 0 0 0 2px #09090A, 0 1px 1px rgba(0,0,0,0.6); } .ds-key:focus-visible { outline: 2px solid #FFFF00; outline-offset: 4px; }"
+    },
+    {
+      "name": "Function key",
+      "kind": "button",
+      "refersTo": "remote-key-pressed",
+      "description": "Teletext function key with a printed label; yellow when toggled on.",
+      "html": "<button class=\"ds-fn\" aria-pressed=\"true\"><svg viewBox=\"0 0 24 20\" width=\"24\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"><rect x=\"2.5\" y=\"2.5\" width=\"19\" height=\"15\" rx=\"1.5\"/><path d=\"M10 6.5v7M14 6.5v7\"/></svg><span>Hold</span></button>",
+      "css": ".ds-fn { display: inline-grid; justify-items: center; gap: 4px; padding: 7px 14px 6px; background: radial-gradient(130% 100% at 50% 16%, #4B4C51 0%, #3B3C40 58%, #303135 100%); color: #ECECEF; border: 0; border-radius: 9px 9px 11px 11px; box-shadow: 0 0 0 2px #09090A, 0 3px 4px 1px rgba(0,0,0,0.55); cursor: pointer; } .ds-fn span { font: 600 11px/1 'Archivo Narrow', 'Arial Narrow', sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #CFD2D8; } .ds-fn[aria-pressed='true'], .ds-fn[aria-pressed='true'] span { color: #FFFF00; } .ds-fn:hover { filter: brightness(1.1); } .ds-fn:focus-visible { outline: 2px solid #FFFF00; outline-offset: 3px; }"
+    },
+    {
+      "name": "Fastext keys",
+      "kind": "button",
+      "refersTo": "fastext-red",
+      "description": "The four colour-keyed link buttons.",
+      "html": "<div class=\"ds-fx\"><button style=\"background:radial-gradient(120% 100% at 50% 20%,#CF4A50,#A2242A)\"></button><button style=\"background:radial-gradient(120% 100% at 50% 20%,#4DA667,#267A3F)\"></button><button style=\"background:radial-gradient(120% 100% at 50% 20%,#E2C85B,#B5962B)\"></button><button style=\"background:radial-gradient(120% 100% at 50% 20%,#5576C8,#2B4B9D)\"></button></div>",
+      "css": ".ds-fx { display: grid; grid-template-columns: repeat(4, 36px); gap: 10px; padding: 12px; background: #232326; } .ds-fx button { height: 15px; border: 0; border-radius: 8px; box-shadow: 0 0 0 2px #09090A, 0 3px 4px 1px rgba(0,0,0,0.55); cursor: pointer; } .ds-fx button:hover { filter: brightness(1.1); } .ds-fx button:focus-visible { outline: 2px solid #FFFF00; outline-offset: 4px; }"
+    },
+    {
+      "name": "Section masthead",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Rows 1-3: a section-colour band with the section word in block mosaic and two label lines.",
+      "html": "<div class=\"ds-mast\"><b>NEWS</b><span>Hacker News<br>Top stories</span></div>",
+      "css": ".ds-mast { display: flex; justify-content: space-between; align-items: center; background: #FF0000; padding: 4px 12px; width: 480px; font: 20px/20px Bedstead, 'Courier New', monospace; } .ds-mast b { font: 400 54px/1 Bedstead, monospace; color: #FFFFFF; letter-spacing: 4px; } .ds-mast span { color: #FFFF00; text-align: right; }"
+    },
+    {
+      "name": "Page reference",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Label, blue dot leaders, yellow page number; the whole row links.",
+      "html": "<a class=\"ds-ref\" href=\"#101\"><span>Top stories</span><i>....</i><b>101</b></a>",
+      "css": ".ds-ref { display: inline-flex; gap: 12px; background: #000; padding: 0 12px; font: 20px/20px Bedstead, 'Courier New', monospace; text-decoration: none; } .ds-ref span { color: #FFFFFF; } .ds-ref i { color: #0000FF; font-style: normal; } .ds-ref b { color: #FFFF00; font-weight: 400; } .ds-ref:hover span { text-decoration: underline; text-underline-offset: 2px; } .ds-ref:focus-visible { outline: 2px solid #FFFF00; }"
+    },
+    {
+      "name": "Masking-tape label",
+      "kind": "custom",
+      "refersTo": "masking-label",
+      "description": "A strip of crêpe masking tape, labelled in marker, stuck crooked on bare plastic.",
+      "html": "<span class=\"ds-mask\">VIDEOTEXT</span>",
+      "css": ".ds-mask { display: inline-block; padding: 5px 12px 4px; background: #E2D1A1; color: #17171A; font: 400 14px/1 'Permanent Marker', 'Marker Felt', cursive; letter-spacing: 0.02em; transform: rotate(-4deg); filter: drop-shadow(0 1px 1px rgba(0,0,0,0.5)); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Set in the Corner, 1993",
+    "overview": "The browser is a television tuned to a teletext service. Everything inside the screen obeys the level-1 standard without exception: a 40 by 25 grid of character cells, eight fully saturated colours, 2 by 3 block mosaics, double height and flash. Outside the screen there is only a dark room and a remote control. The site has no pages in the web sense, only numbered teletext pages that are \"searched for\" and painted row by row.\n\nDensity is the native density of teletext: every one of the 1,000 cells is available, and pages fill them. Hierarchy comes from colour bands, double height and mosaic lettering, never from font size, because there is only one size. The remote is the household's old 90s TV remote, after thirty years on the coffee table: black moulded plastic, domed rubber keys, thumb-worn legends, scratches, a crack held together with yellowed tape, and a masking-tape label someone wrote in marker. It belongs to the room, not the broadcast.",
+    "keyCharacteristics": [
+      "One typeface (Bedstead) at one size on a fixed cell grid; double height is the only scale step.",
+      "Eight inks, no tints: colour is either on or off.",
+      "Block mosaics for every graphic: logos, section mastheads, the weather map, the picture of the day.",
+      "Discrete motion only: a rolling page counter, row-by-row paint and the flash attribute.",
+      "A remote control as the entire navigation system, mirrored on the keyboard, and visibly well used.",
+      "A tube you can switch: curvature, scanlines, flicker, snow, a rolling hum bar, bloom and colour fringes, all on one CRT key.",
+      "Switching on is a ritual: interference, the picture rolling into vertical hold, a test card, then the page.",
+      "Three original games on 600–603, drawn in the same mosaic grid and eight inks."
+    ],
+    "rules": [
+      {
+        "name": "The Eight Inks Rule",
+        "body": "Inside the screen only the eight teletext colours appear: no tints, no opacity, no gradients. A colour is on or it is off.",
+        "section": "colors"
+      },
+      {
+        "name": "The Section Colour Rule",
+        "body": "Each magazine owns one colour for its masthead band and index heading: News red, Markets green, Wikipedia white, Weather cyan, Fun magenta, Games yellow (with blue ink), About blue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Blue Is Paper Rule",
+        "body": "Blue is never text on black (2.4:1). Blue works as a band, as text on light bands (white, cyan, green), or as dot leaders, which are decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Size Rule",
+        "body": "The screen has exactly one type size. Emphasis comes from colour, a band, double height or mosaic lettering, never from a second font size or weight.",
+        "section": "typography"
+      },
+      {
+        "name": "The Clip, Don't Shrink Rule",
+        "body": "Text that does not fit is word-wrapped onto more rows or more subpages, or clipped on a word boundary with an ellipsis. It is never scaled down.",
+        "section": "typography"
+      },
+      {
+        "name": "The Grid Is Law Rule",
+        "body": "Every glyph, band and mosaic lands on a cell or a sixel. Nothing is positioned between cells.",
+        "section": "layout"
+      },
+      {
+        "name": "The Calm Tube Rule",
+        "body": "Flicker never changes brightness by more than 4%, nothing on the tube flashes, and under `prefers-reduced-motion` the snow, flicker and hum bar stand still or disappear. The bend stays, because it does not move.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Thirty Years Rule",
+        "body": "The remote shows its age, and every mark is drawn: scratches and scuffs as hairline SVG strokes, thumb-worn legends as an SVG-noise mask, the crack as a jagged SVG path with a light lip, and repairs as SVG tape with torn ends, texture, creases, bubbles and trapped dirt. Wear never covers a control; the masking label and the tape sit only on bare plastic.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do build every new page as `Screen` cells and sixels through `TT.Screen`, with the masthead, row 22 information band and row 24 Fastext frame.",
+      "Do attribute every external source on row 22, and link out with \"Read online\" where the source has a page.",
+      "Do use double height for the one thing on a page that matters most, and only when the text fits on few enough rows.",
+      "Do keep motion discrete: the header counter rolls at 45ms per step, rows paint two per frame, flash runs 0.75s on and 0.25s off (foreground only), and subpages rotate every 16s unless HOLD is on.",
+      "Do honour `prefers-reduced-motion`: no power-on, no row paint, no flash, a still frame on 888, and still tube effects.",
+      "Do keep every tube effect behind the CRT key, so the clean page is always one press away.",
+      "Do let any key or tap skip the switch-on sequence.",
+      "Do keep the games original and in the teletext world: block mosaics, eight inks, scoreboard on row 1."
+    ],
+    "donts": [
+      "Don't use any colour inside the screen beyond the eight inks, and don't set blue text on black.",
+      "Don't add a second type size, a second screen face, or smooth transitions between pages.",
+      "Don't let wear or repairs cover a control, or turn the remote into a clean modern gadget. The LED in the IR window is a flat red dot when lit, with no glow.",
+      "Don't put a real manufacturer's logo on the remote; the maker's mark is ALICAN.",
+      "Don't fabricate content. Every page shows live data or says the source is off air."
+    ]
+  }
+}

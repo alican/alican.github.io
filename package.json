@@ -1,0 +1,13 @@
+{
+  "name": "alican-de",
+  "version": "1.0.0",
+  "description": "alican.de – a teletext service for the web (Web95 desktop kept in the repo, unpublished)",
+  "scripts": {
+    "start": "npx serve teletext -p 3000",
+    "dev": "npx serve teletext -p 3000 --open",
+    "web95": "npx serve . -p 3001"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}

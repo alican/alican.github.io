@@ -14,32 +14,28 @@ window.onload = function(){
 }
 
 function WellcomeExe(){
-    WindowExe('Welcome',600, 350, null ,false, false,`        
-        <div class="WContent" style="padding-left:20px; padding-right:20px; margin-top: 25px;"> 
-            <h1>Welcome to <span class="title-1">WEB</span> <span class="title-2">95</span></h1>
+    WindowExe('Welcome',600, 430, null ,false, false,`        
+        <div class="WContent" style="padding-left:20px; padding-right:20px; overflow-y:auto; height:calc(100% - 38px); box-sizing:border-box;"> 
+            <h1 style="margin:12px 0 8px 0;">Welcome to <span class="title-1">WEB</span> <span class="title-2">95</span></h1>
             <div class="Wsided-left"> 
-                <div class="WNotes" style="margin-top: 25px; margin-right:10px; width:365px; height:160px"> 
+                <div class="WNotes" style="margin-top: 10px; margin-right:10px; width:365px; height:160px"> 
                     <div><img src="./Styles/icons/bulb.svg" style="width: 50px"></div> 
                     <div style="padding-top:20px"> <b>Did you know...</b> <p id="welcomefact">Texto...</p> </div>      
                 </div>
-                <div style="margin-top: 25px; margin-right:10px; display:flex; flex-direction:column;">
+                <div style="margin-top: 10px; margin-right:10px; display:flex; flex-direction:column;">
                     <button class="button" style="padding:4px; width:130px; margin-bottom:8px" onclick=NewsEXE()> What's <span class="underline">N</span>ew </button>
                     <button class="button" style="padding:4px; width:130px; margin-bottom:8px" onclick=MycomputerEXE()> <span class="underline">M</span>y Computer </button>
                     <button class="button" style="padding:4px; width:130px; margin-bottom:8px" onclick=CmdEXE()> Ms-<span class="underline">D</span>os Prompt </button>
                     <button class="button" style="padding:4px; width:130px; margin-bottom:8px" onclick=RandomFact()> Next <span class="underline">T</span>ip </button>
-                    <hr style="margin-top:80px;">
                 </div>
             </div>
-            <div class="Wsided-left"> 
-                <div style="display:flex; width:438px; align-items: center;"> 
-                    <label class="input" style="margin-top:10px">
+            <div class="Wsided-left" style="margin-top:12px; border-top:1px solid #888; padding-top:8px;"> 
+                <div style="display:flex; align-items: center;"> 
+                    <label class="input" style="margin-right:8px; flex-shrink:0;">
                         <input type="checkbox">
                         <img class="Checkmark" src="./Styles/icons/checkmark-disabled.svg"></img>
                     </label>
-                    <p style="margin-top:16px">Show this Welcome Screen next time you start Web95</p>
-                </div>
-                <div>
-                    <!--<button onclick="console.log()" class="button" style="padding:4px; width:130px; margin-top:8px"> Close </button>-->
+                    <p style="margin:0;">Show this Welcome Screen next time you start Web95</p>
                 </div>
             </div>    
         </div>`

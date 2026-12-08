@@ -104,23 +104,25 @@ function WindowExe(title, width, height, img ,maximizable, ontop, content){
 
     currentselected = localStorage.getItem("currentselected")
 
-    if(currentselected == 0){
+    if(currentselected == 0 || currentselected == null){
         currentselected = top;
         localStorage.setItem("currentselected", top);
-        document.getElementById(top).style.background = "var(--selection-color)";
-        document.getElementById(top).style.color = "white";
-        document.getElementById('win'+top).style.zIndex = 40;    
+        var _topEl = document.getElementById(top);
+        var _winTopEl = document.getElementById('win'+top);
+        if(_topEl){ _topEl.style.background = "var(--selection-color)"; _topEl.style.color = "white"; }
+        if(_winTopEl){ _winTopEl.style.zIndex = 40; }
     }else{
+        var _prevTopEl = document.getElementById(currentselected);
+        var _prevWinEl = document.getElementById('win'+currentselected);
+        if(_prevTopEl){ _prevTopEl.style.background = color_deselected; _prevTopEl.style.color = "var(--body-color)"; }
+        if(_prevWinEl){ _prevWinEl.style.zIndex = 1; }
 
-        document.getElementById(currentselected).style.background = color_deselected;
-        document.getElementById(currentselected).style.color = "var(--body-color)";
-        document.getElementById('win'+currentselected).style.zIndex = 1;   
-        
         currentselected = top;
         localStorage.setItem("currentselected", top);
-        document.getElementById(top).style.background = "var(--selection-color)";
-        document.getElementById(top).style.color = "white";
-        document.getElementById('win'+top).style.zIndex = 40;    
+        var _topEl = document.getElementById(top);
+        var _winTopEl = document.getElementById('win'+top);
+        if(_topEl){ _topEl.style.background = "var(--selection-color)"; _topEl.style.color = "white"; }
+        if(_winTopEl){ _winTopEl.style.zIndex = 40; }
     }
 }
 

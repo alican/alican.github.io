@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>ALICAN.DE | Teletext</title>
+  <script>
+    // Unknown paths land on the teletext: /437 becomes page 437,
+    // the old /impressum/ becomes page 899, anything else the index.
+    (function () {
+      var path = location.pathname.replace(/\/+$/, '');
+      var page = (path.match(/^\/(\d{3})$/) || [])[1];
+      if (!page && /^\/(impressum|inprint)$/i.test(path)) page = '899';
+      location.replace('/' + (page ? '#' + page : ''));
+    })();
+  </script>
+</head>
+<body style="background:#000;color:#fff;font-family:monospace">
+  <p><a href="/" style="color:#ff0">ALICAN.DE teletext, page 100</a></p>
+</body>
+</html>

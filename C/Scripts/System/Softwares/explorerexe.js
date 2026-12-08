@@ -5,7 +5,7 @@
 let currentwindowpid = sessionStorage.setItem("currentpid", "0")
 let currentwindowtitle = sessionStorage.setItem("currenttitle", "0")
 
-let startX, startY;
+let winStartX, winStartY;
 let activeMoveHandler = null;
 
 let lastwindowtitle = null;
@@ -269,13 +269,13 @@ function explorerclickManager(event, title, pid) {
         CurrentWindow.style.zIndex = 99999; 
     })
 
-    startX = event.clientX - CurrentWindow.offsetLeft;
-    startY = event.clientY - CurrentWindow.offsetTop;
+    winStartX = event.clientX - CurrentWindow.offsetLeft;
+    winStartY = event.clientY - CurrentWindow.offsetTop;
 
     if(event.target.closest(".WTop-Bar")){
         activeMoveHandler = (e) => {
-            let newX = e.clientX - startX;
-            let newY = e.clientY - startY;
+            let newX = e.clientX - winStartX;
+            let newY = e.clientY - winStartY;
             CurrentWindow.style.top = newY + 'px';
             CurrentWindow.style.left = newX + 'px';
         };

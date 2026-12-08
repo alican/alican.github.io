@@ -291,15 +291,24 @@ input:focus{
 .overlay{
     height: 100%;
     padding: 4px;
+    position: relative;
+    overflow: hidden;
 }
 
 .desktop_button{
-    display: block;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 
-    width: 90px;
-    height: 80px;
+    position: absolute;
+    top: 0;
+    left: 0;
 
-    padding: 0;
+    width: 80px;
+    height: auto;
+    min-height: 72px;
+
+    padding: 4px 2px;
     margin: 0;
 
     border: none;
@@ -311,6 +320,16 @@ input:focus{
     justify-content: center;
     align-items: center;
     box-shadow: none;
+
+    cursor: default;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+}
+
+.desktop_button.dragging{
+    z-index: 1000;
+    opacity: 0.8;
 }
 
 .desktop_button:hover p, .desktop_button:hover .appicon{
@@ -328,6 +347,14 @@ input:focus{
 
 .appicon{
     width: 40px;
+}
+
+/* Upscaled website favicons keep a crisp, pixelated retro look */
+.appicon.pixelated{
+    height: 40px;
+    object-fit: contain;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
 }
 
 .appdecor{
@@ -398,6 +425,11 @@ button[disabled] img{
     outline: none;
     border: none;
     box-shadow: none;
+}
+
+.desktop_button.desktop-selected p,
+.desktop_button.desktop-selected .appicon{
+    background: var(--selection-color);
 }
 
 .input{

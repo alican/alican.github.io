@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desktop 0.2.1</title>
+    <title>alican.de</title>
     <link rel="stylesheet" href="./Styles/OS.css">
     <link rel="stylesheet" href="./Styles/Softwares.css">
     <link rel="stylesheet" href="./Styles/ExternalSoftwares.css">
@@ -12,12 +12,14 @@
 <body class="Desktop" id="Desktop">
 
     <div id="Overlay" class="overlay">
-        <!--<button ondblclick="new explorer().BuildWindow();" class="desktop_button"><img class="appicon" src="./Styles/AppIcons/emptyreciclebin.ico"> <p>Recycle bin</p></button>
+        <button ondblclick="new explorer().BuildWindow();" class="desktop_button"><img class="appicon" src="./Styles/AppIcons/emptyreciclebin.ico"> <p>Recycle bin</p></button>
         <button ondblclick="MycomputerEXE()" class="desktop_button"><img class="appicon" src="./Styles/AppIcons/mycomputer.ico"> <p>My Computer</p> </button>
-        <button ondblclick="WellcomeExe()" class="desktop_button"><img class="appicon" src="./Styles/icons/System/windowslogo.ico"> <img src="./Styles/icons/System/Shortcut.ico" alt="" class="appdecor"> <p>Welcome.bat</p></button>-->
+        <button ondblclick="WellcomeExe()" class="desktop_button"><img class="appicon" src="./Styles/icons/System/windowslogo.ico"> <img src="./Styles/icons/System/Shortcut.ico" alt="" class="appdecor"> <p>Welcome.bat</p></button>
+        <button ondblclick="InternetExplorerEXE('../demo.html', 'Demo Page')" class="desktop_button"><img class="appicon" src="./Styles/AppIcons/msie1-0.png"> <img src="./Styles/icons/System/Shortcut.ico" alt="" class="appdecor"> <p>demo.html</p></button>
+        <button ondblclick="ImageViewerEXE('./Styles/images/Sample/demo.jpg', 'demo.jpg')" class="desktop_button"><img class="appicon" src="./Styles/AppIcons/camera-0.png"> <p>demo.jpg</p></button>
     </div>
-</body>
-<!--<footer class="Taskbar" id="taskbar">
+
+<footer class="Taskbar" id="taskbar">
     <div>
         <button id="StartButton" class="StartButton" onclick="mainmenuButton()"><img src="./Styles/icons/System/windowsstartlogo.png"><p>Start</p></button>
         <hr>
@@ -31,11 +33,16 @@
             
         </div>
     </div>
-</footer>-->
+</footer>
+</body>
 
     <!-- SYSTEM MANAGERS -->
     <script src="./Scripts/System/Managers/ContextmenuManager.js"></script>
     <script src="./Scripts/System/Softwares/displayexe.js"></script>
+    <script src="./Scripts/System/Softwares/welcomeEXE.js"></script>
+    <script src="./Scripts/System/Softwares/mycommputerEXE.js"></script>
+    <script src="./Scripts/System/Softwares/internetexplorerexe.js"></script>
+    <script src="./Scripts/System/Softwares/imageviewerexe.js"></script>
     <script src="./Scripts/System/Managers/TaskbarManager.js"></script>
     <script src="./Scripts/System/NotificationEXE.js"></script>
     <script src="./Scripts/System/Managers/StartManager.js"></script>
@@ -53,9 +60,15 @@
     
     <script src="./Scripts/System/Time.js"></script>
     <script src="./Scripts/System/ContextmenuEXE.js"></script>
+    <script src="./Scripts/System/Managers/WindowManager.js"></script>
+    <script src="./Scripts/System/WindowExe.js"></script>
     <script src="./Scripts/System/winmenu.js"></script>
     <script src="./Scripts/System/mainmenu.js"></script>
     <script src="./Scripts/System/winmenu2.js"></script>
 
     <!-- EXTERNAL SOFTWARE -->
+    <script src="./Scripts/External/loremipsumexe.js"></script>
+    <script src="./Scripts/System/DesktopSelection.js"></script>
+    <script src="./Scripts/System/Desktopicons.js"></script>
+    <script src="./Scripts/System/DesktopShortcuts.js"></script>
 </html>

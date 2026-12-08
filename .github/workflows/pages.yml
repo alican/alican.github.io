@@ -1,0 +1,30 @@
+# Publishes the teletext service in teletext/ as alican.de.
+# GitHub Pages serves the gh-pages branch; this job replaces its
+# contents on every push to main.
+name: Publish alican.de
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Publish teletext/ to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./teletext
+          publish_branch: gh-pages
+          commit_message: "Publish teletext"

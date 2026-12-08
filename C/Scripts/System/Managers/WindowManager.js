@@ -26,23 +26,25 @@ function mouseDown(e){
         
         }else if(e.target.classList.contains("WTop-Bar") || e.target.classList.contains("WTop-Bar-detectable")){
             idee = e.target.id 
-            if(currentselected == 0){
+            if(currentselected == 0 || currentselected == null){
                 currentselected = idee;
                 localStorage.setItem("currentselected", idee);
-                document.getElementById(idee).style.background = "var(--selection-color)";
-                document.getElementById(idee).style.color = "white";
-                document.getElementById('win'+idee).style.zIndex = 40;    
+                var _el = document.getElementById(idee);
+                var _win = document.getElementById('win'+idee);
+                if(_el){ _el.style.background = "var(--selection-color)"; _el.style.color = "white"; }
+                if(_win){ _win.style.zIndex = 40; }
             }else{
+                var _prev = document.getElementById(currentselected);
+                var _prevWin = document.getElementById('win'+currentselected);
+                if(_prev){ _prev.style.background = color_deselected; _prev.style.color = "var(--body-color)"; }
+                if(_prevWin){ _prevWin.style.zIndex = 1; }
 
-                document.getElementById(currentselected).style.background = color_deselected;
-                document.getElementById(currentselected).style.color = "var(--body-color)";
-                document.getElementById('win'+currentselected).style.zIndex = 1;   
-                
                 currentselected = idee;
                 localStorage.setItem("currentselected", idee);
-                document.getElementById(idee).style.background = "var(--selection-color)";
-                document.getElementById(idee).style.color = "white";
-                document.getElementById('win'+idee).style.zIndex = 40;    
+                var _el = document.getElementById(idee);
+                var _win = document.getElementById('win'+idee);
+                if(_el){ _el.style.background = "var(--selection-color)"; _el.style.color = "white"; }
+                if(_win){ _win.style.zIndex = 40; }
             }
             mouseDownHeader(e);
             
@@ -60,9 +62,11 @@ function mouseDown(e){
                 //console.log("no contextmenu exists")
             }
 
-            document.getElementById(currentselected).style.background = color_deselected;
-            document.getElementById(currentselected).style.color = "var(--body-color)";
-            document.getElementById('win'+currentselected).style.zIndex = 1;   
+            if(currentselected != 0 && document.getElementById(currentselected)){
+                document.getElementById(currentselected).style.background = color_deselected;
+                document.getElementById(currentselected).style.color = "var(--body-color)";
+                document.getElementById('win'+currentselected).style.zIndex = 1;
+            }
         }else{
             //console.log(e.target.id)
         }
@@ -153,4 +157,11 @@ function closeWindow(ides){
     currentselected = 0;
     localStorage.setItem("currentselected", 0);
 }
+
+// Explicitly expose window management functions for inline onclick handlers
+window.closeWindow = closeWindow;
+window.minimizeWindow = minimizeWindow;
+window.maximizeWindow = maximizeWindow;
+window.restoreWindow = restoreWindow;
+window.deminimizeWindow = deminimizeWindow;
 
