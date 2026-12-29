@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snowmageddon</title>
+<script>
+var da = ['en', 'de', 'es', 'it', 'ja', 'zh'], l = (navigator.languages || [navigator.language || 'en']).map(function (x) { return x.slice(0, 2).toLowerCase(); }).filter(function (x) { return da.indexOf(x) >= 0; })[0] || 'en';
+location.replace('/snowmageddon/' + l + '/privacy/');
+</script>
+</head>
+<body><p><a href="/snowmageddon/en/privacy/">English</a> <a href="/snowmageddon/de/privacy/">Deutsch</a> <a href="/snowmageddon/es/privacy/">Español</a> <a href="/snowmageddon/it/privacy/">Italiano</a> <a href="/snowmageddon/ja/privacy/">日本語</a> <a href="/snowmageddon/zh/privacy/">简体中文</a></p></body>
+</html>

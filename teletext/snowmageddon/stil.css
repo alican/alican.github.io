@@ -1,0 +1,26 @@
+:root{color-scheme:light;--tinte:#13233b;--matt:#4a5b75;--schnee:#f3f7fc;--rot:#c8200f;--linie:#d3deeb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--schnee);color:var(--tinte);font:1.0625rem/1.6 system-ui,-apple-system,"Hiragino Sans","PingFang SC",sans-serif}
+a{color:var(--rot);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--rot);outline-offset:3px;border-radius:4px}
+.breit{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+header .breit{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem;padding-top:1.25rem;padding-bottom:1.25rem}
+header .name{display:flex;align-items:center;gap:.75rem;margin-right:auto;color:inherit;font-weight:800;font-size:1.125rem;text-decoration:none}
+header .name img{width:2.5rem;height:2.5rem;border-radius:22%}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+nav a{color:inherit;padding:.5rem 0;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{font-weight:700;text-decoration:underline;text-decoration-color:var(--rot);text-decoration-thickness:3px}
+main{padding:1.5rem 0 4rem}
+h1{font-size:clamp(2rem,7vw,3rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 1rem;text-wrap:balance}
+h2{font-size:1.25rem;line-height:1.3;margin:2.25rem 0 .4rem;text-wrap:balance}
+p{margin:0 0 .8rem;text-wrap:pretty}
+.vor{font-size:1.2rem;color:var(--matt)}
+.stand{color:var(--matt)}
+.gross{display:block;width:9rem;height:9rem;border-radius:22%;margin:1rem 0 2rem}
+.knopf{display:inline-block;background:var(--rot);color:#fff;font-weight:700;text-decoration:none;border-radius:.9rem;padding:.8rem 1.4rem;margin:.5rem 0 1rem}
+address{font-style:normal}
+footer{border-top:1px solid var(--linie);color:var(--matt)}
+footer .breit{padding-top:1.5rem;padding-bottom:2.5rem}
+footer a{color:inherit}
+footer nav+nav{margin-top:.25rem}
